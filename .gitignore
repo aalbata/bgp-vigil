@@ -1,0 +1,4 @@
+data/raw/
+data/_rebuild/
+__pycache__/
+*.pyc

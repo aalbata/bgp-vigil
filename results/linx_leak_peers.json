@@ -1,0 +1,72 @@
+{
+ "collector": "route-views.linx",
+ "session": "leak2019",
+ "origin": "13335",
+ "total_announcements": 238317,
+ "peer_shares": [
+  {
+   "peer": "AS58511",
+   "announcements": 158852,
+   "share": 0.6665575682809032
+  },
+  {
+   "peer": "AS37271",
+   "announcements": 55680,
+   "share": 0.2336383892042951
+  },
+  {
+   "peer": "AS37497",
+   "announcements": 6624,
+   "share": 0.02779491181913166
+  },
+  {
+   "peer": "AS6830",
+   "announcements": 3343,
+   "share": 0.014027534754130003
+  },
+  {
+   "peer": "AS34288",
+   "announcements": 2397,
+   "share": 0.010058031949042662
+  },
+  {
+   "peer": "AS6667",
+   "announcements": 2186,
+   "share": 0.009172656587654258
+  },
+  {
+   "peer": "AS3491",
+   "announcements": 1374,
+   "share": 0.005765430078424955
+  },
+  {
+   "peer": "AS6453",
+   "announcements": 1253,
+   "share": 0.0052577029754486675
+  },
+  {
+   "peer": "AS14537",
+   "announcements": 1247,
+   "share": 0.00523252642488786
+  },
+  {
+   "peer": "AS41811",
+   "announcements": 717,
+   "share": 0.0030085977920165157
+  }
+ ],
+ "top_peer": "AS58511",
+ "top_peer_per_minute": {
+  "announcements_median": 532.0,
+  "announcements_mean": 531.2775919732442,
+  "distinct_prefixes_median": 133.0,
+  "distinct_prefixes_mean": 130.18060200668896
+ },
+ "all_peers_per_minute": {
+  "announcements_median": 567.0,
+  "announcements_mean": 797.0468227424749,
+  "distinct_prefixes_median": 138.0,
+  "distinct_prefixes_mean": 229.21070234113714
+ },
+ "minutes_with_activity": 299
+}
