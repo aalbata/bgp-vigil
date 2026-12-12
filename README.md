@@ -1,7 +1,8 @@
 # VIGIL: anytime-valid BGP incident alarms
 
 Code and data for the letter "Anytime-Valid Alarms for BGP Incident
-Detection via Conformal e-CUSUM Monitors."
+Detection via Conformal e-CUSUM Monitors" by Ali Al Bataineh, published in
+IEEE Networking Letters, 2026, https://doi.org/10.1109/LNET.2026.3749151.
 
 VIGIL monitors one per-minute statistic, the BGP update activity scoped to
 an origin AS, converts each minute into an online conformal p-value, which
@@ -107,6 +108,24 @@ Ordinary-day sessions use the same hours on days from the adjacent weeks,
 screened against public incident records for the monitored origin. The
 second collector, `route-views.linx`, covers every incident session and the
 first ordinary day of each period.
+
+## Citation
+
+If you use the code or the data, please cite the letter (see `CITATION.cff`).
+
+A. Al Bataineh, "Anytime-Valid Alarms for BGP Incident Detection via
+Conformal e-CUSUM Monitors," *IEEE Networking Letters*, 2026,
+doi: [10.1109/LNET.2026.3749151](https://doi.org/10.1109/LNET.2026.3749151).
+
+```bibtex
+@article{albataineh2026anytime,
+  author  = {Al Bataineh, Ali},
+  title   = {Anytime-Valid Alarms for {BGP} Incident Detection via Conformal e-{CUSUM} Monitors},
+  journal = {IEEE Networking Letters},
+  year    = {2026},
+  doi     = {10.1109/LNET.2026.3749151}
+}
+```
 
 ## License
 

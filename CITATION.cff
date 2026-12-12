@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the letter below."
+type: software
+title: "VIGIL: anytime-valid BGP incident alarms"
+authors:
+  - family-names: "Al Bataineh"
+    given-names: "Ali"
+    affiliation: "Higher Colleges of Technology"
+    orcid: "https://orcid.org/0000-0001-9530-7950"
+repository-code: "https://github.com/aalbata/bgp-vigil"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Anytime-Valid Alarms for BGP Incident Detection via Conformal e-CUSUM Monitors"
+  authors:
+    - family-names: "Al Bataineh"
+      given-names: "Ali"
+      affiliation: "Higher Colleges of Technology"
+      orcid: "https://orcid.org/0000-0001-9530-7950"
+  journal: "IEEE Networking Letters"
+  year: 2026
+  doi: "10.1109/LNET.2026.3749151"
+  url: "https://doi.org/10.1109/LNET.2026.3749151"
